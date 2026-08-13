@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Heet Prajapati | Resume</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Use font-awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="resume.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav>
+            <div class="logo" onclick="window.location.href='index.html'">Heet</div>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="education.html">EDUCATION</a></li>
+                <li><a href="skills.html">SKILLS</a></li>
+                <li><a href="projects.html">PROJECTS</a></li>
+                <li><a href="resume.html" class="active">RESUME</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- RESUME SECTION -->
+    <section class="resume-section">
+        <div class="resume-container">
+
+            <div class="resume-header-row">
+                <div class="resume-title">
+                    <h1><i class="fas fa-file-alt"></i> Resume</h1>
+                    <p>A quick glance at my journey.</p>
+                </div>
+                <!-- Download Button -->
+                <a href="Heet reume.pdf" download class="download-btn">
+                    <i class="fas fa-download"></i> Download Resume
+                </a>
+            </div>
+
+            <!-- Main Profile Card -->
+            <div class="resume-card-main reveal">
+                <div class="profile-left">
+                    <div class="profile-header">
+                        <div class="profile-icon">
+                            <!-- Using a laptop icon or similar as seen in the image -->
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h2>HEET PRAJAPATI</h2>
+                    </div>
+
+                    <p class="designation">Frontend Developer & Website Designer | Heet's Portfolio</p>
+
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt" style="color: #e91e63;"></i>
+                            <span>Patan, Gujarat, India</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-envelope" style="color: #fff;"></i>
+                            <span>heetprajapati2401@gmail.com</span>
+                            <span class="divider">|</span>
+                            <i class="fas fa-phone-alt" style="color: #e91e63;"></i>
+                            <span>+91 8734037879</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-right">
+                    <h3>Professional Summary:</h3>
+                    <p>
+                        Passionate Frontend Developer with expertise in building responsive and interactive web
+                        applications.
+                        Skilled in HTML, CSS, JavaScript, and React. Dedicated to creating seamless user experiences and
+                        continuously learning new technologies to solving real-world problems.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Education & Projects Grid -->
+            <div class="resume-grid-two-col">
+                <!-- Education Card -->
+                <div class="resume-card-education reveal">
+                    <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-date">2025 – 2028</span>
+                            <h4>B.Tech in Computer Engineering (Pursuing)</h4>
+                            <p class="timeline-institution">M.B.I.T. (CVM University)</p>
+                            <p class="timeline-desc">Specializing in AI and Deep Learning modules. Developing projects focused on clinical AI modeling and automated recommendation networks.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-date">2020 – 2023</span>
+                            <h4>Diploma in Computer Engineering</h4>
+                            <p class="timeline-institution">K.D. POLYTECHNIC (GTU)</p>
+                            <p class="timeline-desc">Graduated with a CGPA of 7.29. Solid training in database management systems, structured programming, and core software engineering principles.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic Highlights / Projects Card -->
+                <div class="resume-card-education reveal">
+                    <h3><i class="fas fa-project-diagram"></i> Highlight Projects</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-date">Spring Boot</span>
+                            <h4>Bug Board Master</h4>
+                            <p class="timeline-desc">BugBoard is a Bug Tracking and Project Management System developed using Java Spring Boot, JSP, MySQL, and Hibernate. It helps software teams efficiently manage projects, assign tasks, report bugs, and track their resolution through a centralized platform.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-date">DBMS Development</span>
+                            <h4>Library Management System</h4>
+                            <p class="timeline-desc">Constructed a robust Java Swing GUI backed by a MySQL database for handling member authentication, cataloging, checking out, and calculating fines.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="style.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
